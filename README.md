@@ -31,7 +31,7 @@
 
 ## 🐱 `> whoami`
 
-Hello! I'm **John Clarke Ballega**, an aspiring Machine Learning Engineer and Full-Stack Developer based in the Philippines.
+Hello! I'm **Clarke**, an aspiring Machine Learning Engineer and Full-Stack Developer based in the Philippines.
 
 I'm an Information Technology student passionate about building applications that combine intelligent systems, data, and thoughtful user experiences.
 
