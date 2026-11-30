@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · CSS · PHP</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Web Development and Aspiring Machine Learning Engineer · JavaScript · CSS · PHP · Python</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>9 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>77 contributions · 17 active days</p></td>
 </tr>
