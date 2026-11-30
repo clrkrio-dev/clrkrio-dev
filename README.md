@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · clrkrio-dev</sub></p>
 <h1>Clarke</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>Web Development and Aspiring Machine Learning Engineer</h2>
 <p>Official Account</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
