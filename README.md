@@ -168,10 +168,6 @@ Explainable AI-Based System for Detecting Programming Misconceptions and Code Pl
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=clrkrio-dev&show_icons=true&include_all_commits=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00F0FF&text_color=C9D1D9" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=clrkrio-dev&layout=compact&langs_count=8&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9" />
-
 <img width="70%" src="https://streak-stats.demolab.com?user=clrkrio-dev&theme=dark&background=0D1117&border=00FF41&ring=FF00E5&fire=FF00E5&currStreakNum=00FF41&sideNums=00F0FF&currStreakLabel=00F0FF&sideLabels=C9D1D9&dates=8B949E&stroke=00FF41" />
 
 </div>
