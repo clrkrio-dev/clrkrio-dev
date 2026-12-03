@@ -39,11 +39,11 @@ I enjoy working across the development stack — from designing interfaces and b
 
 Currently, I'm focused on:
 
-- 🤖 Developing practical AI and Machine Learning applications.
-- 🌐 Building full-stack applications with React and Python.
-- 📊 Learning Data Science, statistical analysis, and model development.
-- 🧠 Exploring Explainable AI and responsible AI systems.
-- 🛠️ Improving my software engineering and problem-solving skills.
+-  Developing practical AI and Machine Learning applications.
+-  Building full-stack applications with React and Python.
+-  Learning Data Science, statistical analysis, and model development.
+-  Exploring Explainable AI and responsible AI systems.
+-  Improving my software engineering and problem-solving skills.
 
 > My goal is to build technology that doesn't just work, but solves meaningful problems.
 
@@ -53,19 +53,19 @@ Currently, I'm focused on:
 
 <div align="center">
 
-**🧠 Programming Languages**
+** Programming Languages**
 
 <img src="https://skillicons.dev/icons?i=python,java,js,html,css,php&theme=dark" />
 
-**🌐 Frontend Development**
+** Frontend Development**
 
 <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap&theme=dark" />
 
-**⚙️ Backend Development**
+** Backend Development**
 
 <img src="https://skillicons.dev/icons?i=fastapi,spring,django,laravel,nodejs&theme=dark" />
 
-**🤖 AI / Machine Learning / Data Science**
+** AI / Machine Learning / Data Science**
 
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
@@ -74,11 +74,11 @@ Currently, I'm focused on:
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 
-**🗄️ Databases**
+** Databases**
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb&theme=dark" />
 
-**🛠️ Development Tools & Workflow**
+** Development Tools & Workflow**
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode,figma&theme=dark" />
 
@@ -86,7 +86,7 @@ Currently, I'm focused on:
 
 ---
 
-## 🚀 `> ls ./featured-projects`
+##  `> ls ./featured-projects`
 
 A selection of projects and development directions I'm working on.
 
@@ -164,7 +164,7 @@ Explainable AI-Based System for Detecting Programming Misconceptions and Code Pl
 
 ---
 
-## 📊 `> ./stats --player=clrkrio-dev`
+## `> ./stats --player=clrkrio-dev`
 
 <div align="center">
 
@@ -174,7 +174,7 @@ Explainable AI-Based System for Detecting Programming Misconceptions and Code Pl
 
 ---
 
-## 📈 `> tail -f /var/log/contributions.log`
+## `> tail -f /var/log/contributions.log`
 
 <div align="center">
 
@@ -188,7 +188,7 @@ Explainable AI-Based System for Detecting Programming Misconceptions and Code Pl
 
 ---
 
-## 🏆 `> unlock --certifications`
+##  `> unlock --certifications`
 
 Continuously learning through online courses, technical training, and developer education.
 
@@ -203,18 +203,18 @@ See my portfolio for credential details and verification links.
 
 ---
 
-## 🎯 `> cat current_quests.log`
+##  `> cat current_quests.log`
 
 ```diff
-+ [ACTIVE]   🤖 Developing Machine Learning Projects
-+ [ACTIVE]   🌐 Building Full-Stack Applications
-+ [ACTIVE]   📊 Practicing Python, NumPy & Pandas
-+ [ACTIVE]   🧠 Studying AI, Deep Learning & XAI
-+ [ACTIVE]   💻 Improving Data Structures & Algorithms
-! [NEXT]     🚀 Deploying More Real-World Applications
-! [NEXT]     📚 Completing Meaningful Technical Certifications
-! [NEXT]     🔬 Developing an Explainable AI Research Project
-- [BOSS]     👑 Becoming a Machine Learning Engineer
++ [ACTIVE]    Developing Machine Learning Projects
++ [ACTIVE]    Building Full-Stack Applications
++ [ACTIVE]    Practicing Python, NumPy & Pandas
++ [ACTIVE]    Studying AI, Deep Learning & XAI
++ [ACTIVE]    Improving Data Structures & Algorithms
+! [NEXT]      Deploying More Real-World Applications
+! [NEXT]      Completing Meaningful Technical Certifications
+! [NEXT]      Developing an Explainable AI Research Project
+- [BOSS]      Becoming a Machine Learning Engineer
 ```
 
 ---
@@ -229,7 +229,7 @@ See my portfolio for credential details and verification links.
 
 ---
 
-## 📡 `> ping --connect`
+##  `> ping --connect`
 
 <div align="center">
 
@@ -253,10 +253,10 @@ $ whoami
 John Clarke Ballega
 
 $ echo "There is no spoon. Only data."
-$ python3 -c "print('Hello, World! 🧠')"
+$ python3 -c "print('Hello, World! ')"
 
 $ exit 0
-# GAME OVER? Nah — INSERT COIN TO CONTINUE 🪙
+# GAME OVER? Nah — INSERT COIN TO CONTINUE 
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=140&section=footer&text=INSERT%20COIN%20TO%20CONTINUE&fontSize=26&fontColor=00FF41&animation=twinkling&fontAlignY=68" width="100%"/>
