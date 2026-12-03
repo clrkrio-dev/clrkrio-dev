@@ -59,7 +59,7 @@ Currently, I'm focused on:
 
 ** Frontend Development**
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,vite&theme=dark" />
 
 ** Backend Development**
 
