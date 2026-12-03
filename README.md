@@ -72,11 +72,10 @@ Currently, I'm focused on:
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 
 ** Databases**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=dark" />
 
 ** Development Tools & Workflow**
 
