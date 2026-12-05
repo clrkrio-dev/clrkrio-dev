@@ -23,13 +23,13 @@
 
 **Building intelligent systems. Designing useful products. Learning by shipping.**
 
-📍 Philippines · 🎓 Information Technology · 💻 Independent Builder
+Philippines · Information Technology ·  Independent Builder
 
 </div>
 
 ---
 
-## 🐱 `> whoami`
+##  `> whoami`
 
 Hello! I'm **Clarke**, an aspiring Machine Learning Engineer and Full-Stack Developer based in the Philippines.
 
@@ -146,7 +146,7 @@ An LLM application exploring conversational interfaces and model integration.
 
 ---
 
-## 🧪 `> ./research --interests`
+##  `> ./research --interests`
 
 Areas I'm particularly interested in exploring:
 
@@ -218,7 +218,7 @@ See my portfolio for credential details and verification links.
 
 ---
 
-## 🎧 `> now_playing --mode=focus`
+##  `> now_playing --mode=focus`
 
 <div align="center">
 
