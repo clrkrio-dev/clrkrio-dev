@@ -1,7 +1,7 @@
  <div align="center">
 
 <a href="https://clrkrio-dev.github.io/portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=750&height=60&lines=Hi%2C+I'm+John+Clarke+Ballega+%F0%9F%91%8B;Aspiring+Machine+Learning+Engineer;Full-Stack+Developer;Building+with+Code%2C+Data+%26+AI" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=750&height=60&lines=Hi%2C+I'm+John+Clarke+Ballega+%F0%9F%91%8B;Aspiring+Machine+Learning+Engineer;Full-Stack+Developer;Building+with+Code%2C+Data+%26+AI" alt="Typing SVG"/>
 </a>
 
 <br/>
